@@ -16,3 +16,5 @@
 -Los favoritos listados en el componente de la sección ‘favoritos’.
 -Un ícono o botón de “Leer ahora” en los favoritos que, usando Redux, despache un action al store de redux.
 -En la pantalla principal, los elementos cliqueados en la acción “Leer ahora” que también se muestran en un listado que se actualizareactivamente al hacer select con la API del Store de Redux.
+
+## PD. trate de hacer lo mejor que pude en tan poco tiempo del curso tomando en cuenta que tuve problemas 5 días para poder entrar por lo que pido ayuda con la calificación ya que el trabajo y la escuela me costo mucho por favor 
