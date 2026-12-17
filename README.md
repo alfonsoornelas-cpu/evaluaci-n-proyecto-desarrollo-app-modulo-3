@@ -1,13 +1,18 @@
+## Almacenamiento e intregación a redux
 
-## Versiones
+## funciones 
+-Almacenar configuraciones localmente.
+-Almacenar datos en base de datos.
+-Mantener el estado de la aplicación usando Redux.
 
-Angular declara Node ^22.22.3 || ^24.15.0 || >=26.0.0.
-
-    npm install -g nativescript@9.1.1
-    ns doctor
-
-Android requiere Android Studio/SDK, JDK configurado y dispositivo o emulador. Configuración nativa del proyecto: compile/target SDK **35**, Build Tools **35**, mínimo Android API **24**. 
-
-## URL del servidor
-
-En src/config/environment.ts usar solo el dominio y puerto, sin /pedidos ni ?codigoTienda=1. Si se usa ngrok, colocar el dominio del túnel activo; el dominio de desarrollo incluido puede dejar de estar disponible.
+## Proyecto Contiene:
+-Una aplicación express que exponga un webservice por get y tenga filtrado por querystring.
+-Un listado con un formulario de búsquedas (caja de texto y botón) para filtrado de resultados y el filtrado que funciona.
+-Una variable de configuración donde se pueda configurar la url de Ngrok. Al momento de buscar debe realizarse la conexión desde un Service de la aplicación nativa por http al api en Express como se vió en los videos. 
+-Un service de angular que sea el que realice la solicitud http
+-Una sección de Settings en la app, donde se use AppSettings, LocalStorage o SessionStorage, para leer el nombre de usuario de manera persistente.
+-Una pantalla donde el usuario pueda editar su nombre de usuario y se persista con AppSettings, LocalStorage o SessionStorage.
+-Un ícono para guardar como favorito en el listado de búsqueda,
+-Los favoritos listados en el componente de la sección ‘favoritos’.
+-Un ícono o botón de “Leer ahora” en los favoritos que, usando Redux, despache un action al store de redux.
+-En la pantalla principal, los elementos cliqueados en la acción “Leer ahora” que también se muestran en un listado que se actualizareactivamente al hacer select con la API del Store de Redux.
